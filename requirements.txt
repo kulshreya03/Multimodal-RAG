@@ -1,0 +1,12 @@
+sentence-transformers
+qdrant_client
+python-dotenv
+langchain_google_genai
+langchain_core
+langchain
+open_clip_torch 
+pillow 
+torch
+pymupdf
+open_clip_torch 
+tqdm
